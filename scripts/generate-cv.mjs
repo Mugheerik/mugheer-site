@@ -52,7 +52,8 @@ function pageBuilder() {
   const bullet = (value, max = 112) => { wrap(value, max).forEach((row, index) => { text(index === 0 ? `- ${row}` : `  ${row}`, 47, 7.7); y -= 9; }); };
   const project = (name, stack, bullets) => { text(name, 44, 8.7, "F2", "0.10 0.13 0.17"); y -= 10; text(stack, 44, 7.1, "F1", "0.37 0.41 0.45"); y -= 9; bullets.forEach((item) => bullet(item, 116)); y -= 4; };
   const skill = (label, value) => { for (const row of wrap(`${label}: ${value}`, 120)) { text(row, 44, 7.6); y -= 9; } };
-  return { commands, text, get y() { return y; }, header, section, paragraph, bullet, project, skill };
+  const moveDown = (amount) => { y -= amount; };
+  return { commands, text, get y() { return y; }, moveDown, header, section, paragraph, bullet, project, skill };
 }
 
 const pages = [];
@@ -121,7 +122,7 @@ const pages = [];
   p.bullet("Implementing authentication, role-based authorization and tenant-aware resource access.");
   p.bullet("Testing API behavior, data transformations, authorization boundaries and fallback scenarios; using Docker and GitHub Actions for reproducible checks.");
   p.section("Education");
-  p.text("Bachelor of Science in Software Engineering", 44, 8.5, "F2"); p.y -= 10;
+  p.text("Bachelor of Science in Software Engineering", 44, 8.5, "F2"); p.moveDown(10);
   p.paragraph("COMSATS University Islamabad, Abbottabad Campus | 2021 - March 2025 | CGPA: 2.96/4.00", 7.8, 120);
   p.paragraph("Final Year Project: News Broadcast Updates - team-developed mobile community news application with administrator moderation and AI-assisted video-to-text summarization.", 7.8, 120);
   p.section("Certifications & Professional Learning");
