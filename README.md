@@ -1,143 +1,80 @@
-# Mugheer Islam Khattak — Personal Engineering Website (V1)
+# Mugheer Islam Khattak — Engineering Portfolio
 
-A frontend-only personal site built with **React + TypeScript + Vite +
-Tailwind CSS**. No backend, database, auth, or CMS — all content is local
-and static, editable directly in source files.
+A static personal engineering portfolio built with **React, TypeScript, Vite, and Tailwind CSS**. The site has no backend, database, authentication, or CMS; profile and project content is maintained in source files.
 
----
+## Professional positioning
 
-## 1. Project structure
+**Software Engineer | Data Platforms • Backend Systems • AI Integration**
+
+The portfolio presents project experience across Python backend services, data-intensive applications, relational databases, data pipelines, AI-enabled workflows, analytics engineering, testing, and containerized delivery. It distinguishes implemented project experience from longer-term technical direction.
+
+## Project structure
 
 ```
 src/
-├── components/        Reusable UI (Nav, Footer, SectionHeading)
-├── sections/           One file per page section (Hero, About, Work, ...)
-├── content/             ← EDIT HERE for text/data changes
-│   ├── profile.ts        Name, role, contact links, hero copy, nav, about
-│   ├── projects.ts       Customer360 + other projects, architecture, practices
-│   ├── skills.ts         Engineering Focus categories
-│   ├── philosophy.ts     Engineering Philosophy principles
-│   └── timeline.ts       Career Direction stages + Engineering Lab areas
-├── App.tsx              Assembles all sections in order
-├── main.tsx              App entry point
-└── index.css             Design tokens (colors, fonts) + base styles
+├── components/        Reusable UI components
+├── sections/          Hero, About, Work, Engineering, Resume, Contact
+├── content/
+│   ├── profile.ts     Identity, hero copy, contact links, About
+│   ├── projects.ts    Featured and supporting project cards
+│   ├── skills.ts      Engineering experience categories
+│   ├── philosophy.ts  Engineering principles
+│   └── timeline.ts    Career direction and engineering areas
+├── App.tsx            Page composition
+├── main.tsx           Application entry point
+└── index.css          Design tokens and base styles
+scripts/
+└── generate-cv.mjs    Builds the two-page PDF CV using Node.js built-ins
 public/
-├── favicon.svg, og-cover.svg, robots.txt, sitemap.xml
-└── Mugheer_Islam_Khattak_Resume.pdf   ← ADD THIS FILE (see §5)
+├── favicon.svg
+├── og-cover.svg
+├── robots.txt
+└── sitemap.xml
 ```
 
-Content is intentionally separated from UI components, so future updates
-(new project, new skill, tweaked copy) only require editing a file in
-`src/content/`, never the component markup.
+## Run locally
 
----
-
-## 2. Run locally
-
-Requires Node.js 18+.
+Requires Node.js 18 or newer.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Opens at `http://localhost:5173`.
+Open the local URL printed by Vite.
 
----
-
-## 3. Build for production
+## Build and checks
 
 ```bash
-npm run build      # type-checks, then builds to dist/
-npm run preview    # serve the production build locally to sanity-check it
+npm run build
+npm run typecheck
+npm run lint
+npm run format:check
 ```
 
-Other useful scripts:
+The production build generates `public/Mugheer_Islam_Khattak_Master_CV.pdf` before Vite copies the public assets into `dist/`. The generated PDF is intentionally not committed as a binary; the source CV content and generator are version-controlled in `scripts/generate-cv.mjs`.
 
-```bash
-npm run lint          # ESLint
-npm run typecheck     # TypeScript, no emit
-npm run format         # Prettier — write
-npm run format:check  # Prettier — check only
-```
+## Updating portfolio content
 
-All four currently pass with zero errors/warnings.
+| File | Purpose |
+| --- | --- |
+| `src/content/profile.ts` | Professional title, contact links, hero copy, and About text |
+| `src/content/projects.ts` | Featured and supporting project descriptions, technology, and links |
+| `src/content/skills.ts` | Engineering experience categories |
+| `src/content/timeline.ts` | Career direction and areas under development |
+| `scripts/generate-cv.mjs` | CV content and PDF layout |
 
----
+Update the CV generator whenever a material CV change is made, then run `npm run build` to regenerate the PDF.
 
-## 4. Editable content files
+## Deployment
 
-| File                        | Controls                                                                                   |
-| --------------------------- | ------------------------------------------------------------------------------------------ |
-| `src/content/profile.ts`    | Name, email, GitHub, LinkedIn, hero text, nav links, About paragraphs                      |
-| `src/content/projects.ts`   | Customer360 details, architecture layers, practices, future direction, other project cards |
-| `src/content/skills.ts`     | Engineering Focus categories and their Current/Developing/Exploring labels                 |
-| `src/content/philosophy.ts` | The five Engineering Philosophy principles                                                 |
-| `src/content/timeline.ts`   | Career Direction stages and Engineering Lab area cards                                     |
+The site is a static Vite application and can be deployed to Vercel or another static host.
 
-Colors and fonts live in `src/index.css` under the `@theme` block if you
-ever want to adjust the visual system.
+- Build command: `npm run build`
+- Output directory: `dist`
 
----
+The canonical site URL and sitemap currently use `https://mugheer-site.vercel.app/`. Update both if the production domain changes.
 
-## 5. Add the resume
+## Scope
 
-The Resume section links to:
-
-```
-/public/Mugheer_Islam_Khattak_Resume.pdf
-```
-
-Drop your actual PDF at that exact path (same filename) and the
-"Download Resume" button works immediately — no code changes needed.
-A placeholder note (`public/README_RESUME_PLACEHOLDER.txt`) marks the
-spot; delete it once the real file is in place.
-
----
-
-## 6. Links to double-check before deploying
-
-- **LinkedIn** — already set to the URL you provided:
-  `https://www.linkedin.com/in/mugheer-islam-khattak-7a1ab831b/`
-  Update in `src/content/profile.ts` if it ever changes.
-- **Customer360 GitHub link** — set to
-  `https://github.com/Mugheerik/customer360-platform` in
-  `src/content/projects.ts`. Update if the repo name/URL differs.
-- **Canonical / OG URL** — `index.html` and `public/sitemap.xml` currently
-  point to `https://mugheerislamkhattak.dev/` as a placeholder domain.
-  Replace with your real deployed domain once you have one.
-- Other project cards (Healthcare Analytics, Stock Market Pipeline, SaaS
-  Funnel Analytics) have no GitHub link yet since none was provided — add
-  one in `src/content/projects.ts` if/when a repo exists.
-
----
-
-## 7. Deploy as a static site
-
-The production build in `dist/` is plain static HTML/CSS/JS — deploy it
-anywhere that serves static files:
-
-**Vercel / Netlify (recommended, zero-config)**
-
-1. Push this repo to GitHub.
-2. Import it in Vercel or Netlify.
-3. Build command: `npm run build` — Output directory: `dist`.
-
-**GitHub Pages**
-
-1. `npm run build`
-2. Deploy the `dist/` folder to the `gh-pages` branch (e.g. with the
-   `gh-pages` npm package, or GitHub Actions).
-
-**Any static host (S3, Cloudflare Pages, etc.)**
-Just upload the contents of `dist/` after running `npm run build`.
-
----
-
-## 8. What's intentionally not here (by design, per V1 scope)
-
-No backend, database, authentication, CMS, admin panel, blog backend,
-contact API, AI chatbot, analytics, user accounts, Kubernetes, or
-microservices. All copy is real content you provided or clearly-marked
-placeholders — nothing was fabricated (no invented employers, clients,
-awards, statistics, or live URLs).
+This repository is the personal portfolio website, not a backend product. It intentionally does not add a database, authentication, CMS, contact API, Kubernetes, or microservices. Project descriptions are intended to reflect work implemented in the linked repositories; technologies being explored are described as development direction rather than completed production experience.

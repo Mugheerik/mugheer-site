@@ -4,24 +4,13 @@ import { labAreas } from "../content/timeline";
 export default function EngineeringLab() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-24 md:px-10">
-      <SectionHeading
-        figure="07"
-        title="Engineering Lab"
-        description="A space for documenting architecture experiments, system designs, cloud and production engineering work, distributed systems explorations, and applied AI integration as the engineering journey progresses."
-      />
-
+      <SectionHeading figure="07" title="Engineering Lab" description="Areas I use to guide ongoing engineering practice and exploration: backend architecture, dependable data platforms, system reliability, distributed systems, and applied AI integration." />
       <div className="mt-14 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {labAreas.map((area) => (
           <div key={area.title} className="flex flex-col bg-paper p-6">
-            <h3 className="font-display text-base font-semibold text-ink">
-              {area.title}
-            </h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
-              {area.description}
-            </p>
-            <span className="drawing-label mt-4 text-ink-faint">
-              Developing
-            </span>
+            <h3 className="font-display text-base font-semibold text-ink">{area.title}</h3>
+            <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">{area.description}</p>
+            <span className="drawing-label mt-4 text-ink-faint">Developing</span>
           </div>
         ))}
       </div>

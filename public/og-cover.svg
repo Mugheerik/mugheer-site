@@ -6,6 +6,7 @@
     <line x1="120" y1="340" x2="1080" y2="340"/>
   </g>
   <rect x="112" y="132" width="16" height="16" fill="none" stroke="#E8A23D" stroke-width="1.5"/>
-  <text x="120" y="440" font-family="Space Grotesk, sans-serif" font-size="52" fill="#E8EAED" font-weight="600">Mugheer Islam Khattak</text>
-  <text x="120" y="490" font-family="IBM Plex Mono, monospace" font-size="22" fill="#98A1AC">Software Engineer building toward Platform &amp; Intelligent Systems Engineering</text>
+  <text x="120" y="420" font-family="Space Grotesk, sans-serif" font-size="52" fill="#E8EAED" font-weight="600">Mugheer Islam Khattak</text>
+  <text x="120" y="480" font-family="IBM Plex Mono, monospace" font-size="24" fill="#98A1AC">Software Engineer</text>
+  <text x="120" y="526" font-family="IBM Plex Mono, monospace" font-size="19" fill="#98A1AC">Data Platforms | Backend Systems | AI Integration</text>
 </svg>

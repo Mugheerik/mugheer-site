@@ -4,22 +4,10 @@ export interface TimelineStage {
 }
 
 export const careerStages: TimelineStage[] = [
-  {
-    label: "Data Engineering & Analytics",
-    status: "current",
-  },
-  {
-    label: "Reliable Data Pipelines & Data Quality",
-    status: "developing",
-  },
-  {
-    label: "Data Warehousing & Pipeline Orchestration",
-    status: "direction",
-  },
-  {
-    label: "Data Infrastructure & Distributed Systems",
-    status: "direction",
-  },
+  { label: "Software Engineering: Backend & Data-Intensive Applications", status: "current" },
+  { label: "Reliable Data Platforms & Backend Systems", status: "developing" },
+  { label: "Distributed Systems & Platform Engineering", status: "direction" },
+  { label: "Intelligent Software Systems Architecture", status: "direction" },
 ];
 
 export interface LabArea {
@@ -28,28 +16,10 @@ export interface LabArea {
 }
 
 export const labAreas: LabArea[] = [
-  {
-    title: "Data Pipelines",
-    description: "API ingestion, incremental processing, validation, and reliable loading.",
-  },
-  {
-    title: "Data Quality",
-    description: "Freshness, validation rules, pipeline observability, and trustworthy outputs.",
-  },
-  {
-    title: "Data Warehousing",
-    description: "Dimensional modeling, analytical SQL, and structured reporting layers.",
-  },
-  {
-    title: "Orchestration",
-    description: "Learning workflow scheduling, dependencies, retries, and operational monitoring.",
-  },
-  {
-    title: "Data Infrastructure",
-    description: "Cloud data platforms, storage systems, and scalable data processing foundations.",
-  },
-  {
-    title: "Backend Foundations",
-    description: "APIs, relational databases, testing, and service reliability.",
-  },
+  { title: "Backend Systems", description: "API boundaries, relational persistence, authentication, authorization, and maintainable service design." },
+  { title: "Data Platforms", description: "Ingestion, transformation, validation, incremental processing, and trustworthy data delivery." },
+  { title: "Data Reliability", description: "Freshness, observability, failure handling, repeatable execution, and operational quality." },
+  { title: "Distributed Systems", description: "Developing a deeper understanding of coordination, scalability, resilience, and distributed data infrastructure." },
+  { title: "AI Application Integration", description: "Integrating model APIs and asynchronous AI workflows into useful, secure software applications." },
+  { title: "System Architecture", description: "Evaluating architecture choices against real requirements, complexity, reliability, and long-term change." },
 ];
