@@ -36,7 +36,7 @@ function pageBuilder() {
     if (first) {
       y = 798;
       text("MUGHEER ISLAM KHATTAK", 44, 18, "F2", "0.08 0.10 0.13"); y -= 20;
-      text("SOFTWARE ENGINEER | DATA PLATFORMS | BACKEND SYSTEMS | AI INTEGRATION", 44, 9.2, "F2", "0.20 0.34 0.45"); y -= 14;
+      text("SOFTWARE ENGINEER | FULL-STACK | DATA-INTENSIVE & PLATFORM SYSTEMS", 44, 9.2, "F2", "0.20 0.34 0.45"); y -= 14;
       text("Abbottabad, Pakistan | +92 320 5802402 | mugheer.ik1@gmail.com", 44, 8); y -= 11;
       text("LinkedIn: linkedin.com/in/mugheer-islam-khattak-7a1ab831b | GitHub: github.com/Mugheerik | Portfolio: mugheer-site.vercel.app", 44, 7.2, "F1", "0.34 0.38 0.42"); y -= 8;
       line(44, 551, y); y -= 15;
@@ -61,7 +61,7 @@ const pages = [];
   const p = pageBuilder();
   p.header(true);
   p.section("Professional Profile");
-  p.paragraph("Software Engineering graduate with hands-on project experience building data-intensive applications, Python backend services, database-backed platforms and AI-enabled workflows. Works across the software lifecycle - from API and data ingestion design to relational data modeling, authentication and authorization, automated testing, containerized development and application delivery. Practical experience includes reliable data pipelines, asynchronous document processing with the Gemini API, multi-tenant access control, Redis-backed caching and AI-assisted video summarization integration.");
+  p.paragraph("Software Engineering graduate with hands-on project experience building full-stack applications, Python backend services, database-backed platforms and data-intensive workflows. Works across the software stack - from frontend interfaces and API design to relational data modeling, authentication and authorization, data ingestion, automated testing, containerized development and application delivery. Practical experience includes reliable data pipelines, asynchronous document processing with the Gemini API, multi-tenant access control, Redis-backed caching and AI-assisted video summarization integration.");
   p.section("Technical Skills");
   p.skill("Programming", "Python, SQL, JavaScript, TypeScript");
   p.skill("Backend & APIs", "FastAPI, Flask, REST API design, SQLAlchemy, Pydantic, Alembic, JWT authentication");
