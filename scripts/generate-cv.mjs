@@ -36,7 +36,7 @@ function pageBuilder() {
     if (first) {
       y = 798;
       text("MUGHEER ISLAM KHATTAK", 44, 18, "F2", "0.08 0.10 0.13"); y -= 20;
-      text("SOFTWARE ENGINEER | FULL-STACK | DATA-INTENSIVE & PLATFORM SYSTEMS", 44, 9.2, "F2", "0.20 0.34 0.45"); y -= 14;
+      text("SOFTWARE ENGINEER | FULL-STACK, DATA-INTENSIVE & PLATFORM SYSTEMS", 44, 9.2, "F2", "0.20 0.34 0.45"); y -= 14;
       text("Abbottabad, Pakistan | +92 320 5802402 | mugheer.ik1@gmail.com", 44, 8); y -= 11;
       text("LinkedIn: linkedin.com/in/mugheer-islam-khattak-7a1ab831b | GitHub: github.com/Mugheerik | Portfolio: mugheer-site.vercel.app", 44, 7.2, "F1", "0.34 0.38 0.42"); y -= 8;
       line(44, 551, y); y -= 15;
@@ -72,28 +72,20 @@ const pages = [];
   p.skill("Analytics & Visualization", "Pandas, Power BI, DAX, Power Query, Plotly, dimensional modeling");
   p.skill("Engineering & Delivery", "Docker, Docker Compose, Git, GitHub Actions, Linux, pytest, HTTPX, Ruff, CI workflows");
   p.section("Selected Engineering Projects");
-  p.project("EnviroTrack - Reliable Environmental Data Platform", "Python | PostgreSQL | Open-Meteo API | Pandas | Streamlit | Plotly | Docker | pytest", [
-    "Built an automated weather-data pipeline that retrieves forecast data, preserves timestamped raw JSON snapshots, validates hourly measurements and loads structured records into PostgreSQL.",
-    "Implemented idempotent incremental upserts, pipeline-run tracking, data-quality metrics, freshness monitoring, retry handling and request timeouts; the workflow processes 168 hourly forecast records per run.",
-    "Deployed an interactive Streamlit/Plotly dashboard connected to hosted PostgreSQL and scheduled recurring ingestion with Windows Task Scheduler. Live demo: envirotrack-abbottabad.streamlit.app.",
+  p.project("Customer360 - Full-Stack Customer Management Platform", "Python | FastAPI | React | TypeScript | PostgreSQL | SQLAlchemy | Alembic | Docker", [
+    "Built a full-stack customer management application using a modular-monolith backend and React/TypeScript frontend, supporting customer records, notes, tasks and activity history.",
+    "Implemented layered backend components, REST endpoints, JWT authentication, role-based authorization, database migrations and explicit transaction handling.",
+    "Organized development and delivery with automated tests, Docker Compose and GitHub Actions CI.",
   ]);
   p.project("Doc Service - AI-Assisted Document Processing", "Python | FastAPI | Next.js | React | TypeScript | PostgreSQL | Gemini API | Docker", [
     "Developed a web application for authenticated PDF, DOCX and TXT uploads, text extraction, processing-status tracking and AI-generated document analysis.",
     "Integrated the Google Gemini API into an asynchronous processing workflow and persisted document metadata, extracted text, status and analysis results in PostgreSQL.",
     "Implemented JWT authentication, user-level document ownership, failure-status handling, Docker Compose, automated backend checks and GitHub Actions CI.",
   ]);
-  p.project("Customer360 - Customer Management Platform", "Python | FastAPI | React | TypeScript | PostgreSQL | SQLAlchemy | Alembic | Docker", [
-    "Built a full-stack customer management application using a modular-monolith backend and React/TypeScript frontend, supporting customer records, notes, tasks and activity history.",
-    "Implemented layered backend components, REST endpoints, JWT authentication, role-based authorization, database migrations and explicit transaction handling.",
-    "Organized development and delivery with automated tests, Docker Compose and GitHub Actions CI.",
+  p.project("News Broadcast Updates - Final Year Project", "React Native | Expo | Firebase Authentication | Cloud Firestore | Firebase Storage | Python | Flask", [
+    "Co-developed a community-driven mobile news application as a three-member final-year project, supporting local news browsing and user-submitted text, image and video content with administrator moderation.",
+    "Integrated an AI-assisted video-to-text summarization feature through a Python/Flask service.",
   ]);
-  if (p.y < 42) throw new Error("Page 1 CV content exceeds the printable page area.");
-  pages.push(p.commands.join("\n"));
-}
-{
-  const p = pageBuilder();
-  p.header(false);
-  p.section("Backend, Platform & AI-Enabled Applications");
   p.project("TeamFlow - Multi-Tenant Task Management API", "Python | FastAPI | PostgreSQL | SQLAlchemy | Alembic | pytest | Docker", [
     "Designed a multi-tenant API for organizations, memberships, projects and tasks, with OWNER, ADMIN and MEMBER authorization roles.",
     "Enforced organization-scoped resource access using authenticated membership checks rather than trusting client-supplied tenant identifiers; added cross-organization security tests.",
@@ -102,9 +94,20 @@ const pages = [];
     "Built an authenticated URL-shortening service with link ownership, expiration, public redirects and click analytics.",
     "Used Redis for redirect caching and rate limiting while retaining PostgreSQL as the source of truth; included cache-failure fallback behavior and automated tests.",
   ]);
-  p.project("News Broadcast Updates - Final Year Project", "React Native | Expo | Firebase Authentication | Cloud Firestore | Firebase Storage | Python | Flask", [
-    "Co-developed a community-driven mobile news application as a three-member final-year project, supporting local news browsing and user-submitted text, image and video content with administrator moderation.",
-    "Integrated an AI-assisted video-to-text summarization feature through a Python/Flask service.",
+  if (p.y < 42) throw new Error("Page 1 CV content exceeds the printable page area.");
+  pages.push(p.commands.join("\n"));
+}
+{
+  const p = pageBuilder();
+  p.header(false);
+  p.section("Data-Intensive Systems & Analytics Projects");
+  p.project("TeamFlow - Multi-Tenant Task Management API", "Python | FastAPI | PostgreSQL | SQLAlchemy | Alembic | pytest | Docker", [
+    "Designed a multi-tenant API for organizations, memberships, projects and tasks, with OWNER, ADMIN and MEMBER authorization roles.",
+    "Enforced organization-scoped resource access using authenticated membership checks rather than trusting client-supplied tenant identifiers; added cross-organization security tests.",
+  ]);
+  p.project("LinkVault - URL Shortening and Analytics API", "Python | FastAPI | PostgreSQL | Redis | Docker | GitHub Actions", [
+    "Built an authenticated URL-shortening service with link ownership, expiration, public redirects and click analytics.",
+    "Used Redis for redirect caching and rate limiting while retaining PostgreSQL as the source of truth; included cache-failure fallback behavior and automated tests.",
   ]);
   p.section("Data Engineering & Analytics Projects");
   p.project("SaaS Funnel & Revenue Analytics", "Python | PostgreSQL | dbt | Power BI", [
