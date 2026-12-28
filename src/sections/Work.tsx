@@ -43,7 +43,7 @@ export default function Work() {
       </div>
       <div className="mt-16">
         <div className="flex items-center gap-4">
-          <p className="drawing-label">Additional Backend, Mobile &amp; Analytics Projects</p>
+          <p className="drawing-label">Additional Data &amp; Analytics Projects</p>
           <div className="h-px flex-1 bg-line" />
         </div>
         <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
