@@ -4,10 +4,10 @@ export interface TimelineStage {
 }
 
 export const careerStages: TimelineStage[] = [
-  { label: "Software Engineering: Backend & Data-Intensive Applications", status: "current" },
-  { label: "Reliable Data Platforms & Backend Systems", status: "developing" },
+  { label: "Full-Stack Software Engineering & Data-Intensive Applications", status: "current" },
+  { label: "Reliable Backend & Data Platform Systems", status: "developing" },
   { label: "Distributed Systems & Platform Engineering", status: "direction" },
-  { label: "Intelligent Software Systems Architecture", status: "direction" },
+  { label: "Software Architecture for Intelligent Platforms", status: "direction" },
 ];
 
 export interface LabArea {
@@ -16,10 +16,10 @@ export interface LabArea {
 }
 
 export const labAreas: LabArea[] = [
+  { title: "Full-Stack Applications", description: "Frontend interfaces, backend APIs, application workflows, and integration across the stack." },
   { title: "Backend Systems", description: "API boundaries, relational persistence, authentication, authorization, and maintainable service design." },
-  { title: "Data Platforms", description: "Ingestion, transformation, validation, incremental processing, and trustworthy data delivery." },
-  { title: "Data Reliability", description: "Freshness, observability, failure handling, repeatable execution, and operational quality." },
+  { title: "Data-Intensive Systems", description: "Ingestion, transformation, validation, incremental processing, and trustworthy data delivery." },
+  { title: "Data & System Reliability", description: "Freshness, observability, failure handling, repeatable execution, and operational quality." },
   { title: "Distributed Systems", description: "Developing a deeper understanding of coordination, scalability, resilience, and distributed data infrastructure." },
-  { title: "AI Application Integration", description: "Integrating model APIs and asynchronous AI workflows into useful, secure software applications." },
-  { title: "System Architecture", description: "Evaluating architecture choices against real requirements, complexity, reliability, and long-term change." },
+  { title: "Platform Architecture", description: "Evaluating architecture choices against real requirements, complexity, reliability, and long-term change." },
 ];
