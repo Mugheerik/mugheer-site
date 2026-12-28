@@ -4,9 +4,9 @@ A static personal engineering portfolio built with **React, TypeScript, Vite, an
 
 ## Professional positioning
 
-**Software Engineer | Data Platforms • Backend Systems • AI Integration**
+**Software Engineer | Full-Stack, Data-Intensive & Platform Systems**
 
-The portfolio presents project experience across Python backend services, data-intensive applications, relational databases, data pipelines, AI-enabled workflows, analytics engineering, testing, and containerized delivery. It distinguishes implemented project experience from longer-term technical direction.
+The portfolio presents full-stack application development, Python backend services, relational databases, data-intensive workflows, data platforms, system integration, testing, and containerized delivery. It distinguishes implemented project experience from longer-term technical direction.
 
 ## Project structure
 
