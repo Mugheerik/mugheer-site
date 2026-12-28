@@ -12,25 +12,6 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
-    id: "envirotrack",
-    name: "EnviroTrack",
-    tagline: "Data-Intensive Environmental Platform",
-    description:
-      "An end-to-end environmental data application that ingests forecast data from Open-Meteo, preserves raw responses, validates and normalizes hourly records, and loads structured data into PostgreSQL. A deployed dashboard presents pipeline outputs, freshness, and data-quality information.",
-    tech: ["Python", "SQL", "PostgreSQL", "Open-Meteo API", "Pandas", "Streamlit", "Plotly", "Docker", "pytest"],
-    features: [
-      "Raw JSON snapshots for traceability and reproducibility",
-      "Validation and normalization of hourly forecast records",
-      "Idempotent incremental PostgreSQL upserts",
-      "Pipeline-run tracking, data-quality metrics, and freshness checks",
-      "Request timeouts, retry handling, and automated tests",
-      "Hosted PostgreSQL database and deployed Streamlit dashboard",
-      "Scheduled ingestion using Windows Task Scheduler",
-    ],
-    github: "https://github.com/Mugheerik/EnviroTrack",
-    demo: "https://envirotrack-abbottabad.streamlit.app/",
-  },
-  {
     id: "customer360",
     name: "Customer360",
     tagline: "Full-Stack Customer Management Platform",
@@ -46,23 +27,6 @@ export const featuredProjects: Project[] = [
     ],
     github: "https://github.com/Mugheerik/customer360-platform",
   },
-  {
-    id: "teamflow",
-    name: "TeamFlow",
-    tagline: "Multi-Tenant Backend Platform",
-    description:
-      "A backend API for organizations, memberships, projects, and tasks, focused on organization-scoped resources and secure server-side authorization.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "pytest", "Docker"],
-    features: [
-      "Owner, Admin, and Member authorization roles",
-      "Tenant-aware data access, database constraints, and indexes",
-      "Cross-tenant security tests and GitHub Actions CI",
-    ],
-    github: "https://github.com/Mugheerik/TeamFlow",
-  },
-];
-
-export const secondaryProjects: Project[] = [
   {
     id: "doc-service",
     name: "Doc Service",
@@ -81,20 +45,6 @@ export const secondaryProjects: Project[] = [
     note: "Runs locally; no public demo is available.",
   },
   {
-    id: "linkvault",
-    name: "LinkVault",
-    tagline: "Backend Service & Caching",
-    description:
-      "An authenticated URL-shortening service with PostgreSQL persistence, Redis caching, rate limiting, link expiration, public redirects, and click analytics.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "GitHub Actions"],
-    features: [
-      "Authenticated URL management, ownership, and expiration",
-      "Redis redirect caching with PostgreSQL as the source of truth",
-      "Rate limiting, cache-failure fallback, and automated tests",
-    ],
-    github: "https://github.com/Mugheerik/LinkVault",
-  },
-  {
     id: "news-broadcast",
     name: "News Broadcast Updates",
     tagline: "Final-Year Mobile Application",
@@ -108,6 +58,56 @@ export const secondaryProjects: Project[] = [
       "AI-assisted video-to-text summarization through a Python/Flask service",
     ],
     github: "https://github.com/Mugheerik/newsbroadcast",
+  },
+  {
+    id: "teamflow",
+    name: "TeamFlow",
+    tagline: "Multi-Tenant Backend Platform",
+    description:
+      "A backend API for organizations, memberships, projects, and tasks, focused on organization-scoped resources and secure server-side authorization.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "pytest", "Docker"],
+    features: [
+      "Owner, Admin, and Member authorization roles",
+      "Tenant-aware data access, database constraints, and indexes",
+      "Cross-tenant security tests and GitHub Actions CI",
+    ],
+    github: "https://github.com/Mugheerik/TeamFlow",
+  },
+  {
+    id: "linkvault",
+    name: "LinkVault",
+    tagline: "Backend Service & Caching",
+    description:
+      "An authenticated URL-shortening service with PostgreSQL persistence, Redis caching, rate limiting, link expiration, public redirects, and click analytics.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "GitHub Actions"],
+    features: [
+      "Authenticated URL management, ownership, and expiration",
+      "Redis redirect caching with PostgreSQL as the source of truth",
+      "Rate limiting, cache-failure fallback, and automated tests",
+    ],
+    github: "https://github.com/Mugheerik/LinkVault",
+  },
+];
+
+export const secondaryProjects: Project[] = [
+  {
+    id: "envirotrack",
+    name: "EnviroTrack",
+    tagline: "Reliable Environmental Data Platform",
+    description:
+      "An end-to-end environmental data application that ingests forecast data from Open-Meteo, preserves raw responses, validates and normalizes hourly records, and loads structured data into PostgreSQL. A deployed dashboard presents pipeline outputs, freshness, and data-quality information.",
+    tech: ["Python", "SQL", "PostgreSQL", "Open-Meteo API", "Pandas", "Streamlit", "Plotly", "Docker", "pytest"],
+    features: [
+      "Raw JSON snapshots for traceability and reproducibility",
+      "Validation and normalization of hourly forecast records",
+      "Idempotent incremental PostgreSQL upserts",
+      "Pipeline-run tracking, data-quality metrics, and freshness checks",
+      "Request timeouts, retry handling, and automated tests",
+      "Hosted PostgreSQL database and deployed Streamlit dashboard",
+      "Scheduled ingestion using Windows Task Scheduler",
+    ],
+    github: "https://github.com/Mugheerik/EnviroTrack",
+    demo: "https://envirotrack-abbottabad.streamlit.app/",
   },
   {
     id: "saas-funnel-analytics",
