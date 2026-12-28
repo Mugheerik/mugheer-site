@@ -86,6 +86,13 @@ const pages = [];
     "Co-developed a community-driven mobile news application as a three-member final-year project, supporting local news browsing and user-submitted text, image and video content with administrator moderation.",
     "Integrated an AI-assisted video-to-text summarization feature through a Python/Flask service.",
   ]);
+  if (p.y < 42) throw new Error("Page 1 CV content exceeds the printable page area.");
+  pages.push(p.commands.join("\n"));
+}
+{
+  const p = pageBuilder();
+  p.header(false);
+  p.section("Data-Intensive Systems & Analytics Projects");
   p.project("TeamFlow - Multi-Tenant Task Management API", "Python | FastAPI | PostgreSQL | SQLAlchemy | Alembic | pytest | Docker", [
     "Designed a multi-tenant API for organizations, memberships, projects and tasks, with OWNER, ADMIN and MEMBER authorization roles.",
     "Enforced organization-scoped resource access using authenticated membership checks rather than trusting client-supplied tenant identifiers; added cross-organization security tests.",
@@ -94,13 +101,6 @@ const pages = [];
     "Built an authenticated URL-shortening service with link ownership, expiration, public redirects and click analytics.",
     "Used Redis for redirect caching and rate limiting while retaining PostgreSQL as the source of truth; included cache-failure fallback behavior and automated tests.",
   ]);
-  if (p.y < 42) throw new Error("Page 1 CV content exceeds the printable page area.");
-  pages.push(p.commands.join("\n"));
-}
-{
-  const p = pageBuilder();
-  p.header(false);
-  p.section("Data-Intensive Systems & Analytics Projects");
   p.project("TeamFlow - Multi-Tenant Task Management API", "Python | FastAPI | PostgreSQL | SQLAlchemy | Alembic | pytest | Docker", [
     "Designed a multi-tenant API for organizations, memberships, projects and tasks, with OWNER, ADMIN and MEMBER authorization roles.",
     "Enforced organization-scoped resource access using authenticated membership checks rather than trusting client-supplied tenant identifiers; added cross-organization security tests.",
