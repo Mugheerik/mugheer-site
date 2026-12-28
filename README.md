@@ -1,12 +1,22 @@
 # Mugheer Islam Khattak — Engineering Portfolio
 
-A static personal engineering portfolio built with **React, TypeScript, Vite, and Tailwind CSS**. The site has no backend, database, authentication, or CMS; profile and project content is maintained in source files.
+A personal engineering portfolio built with **React, TypeScript, Vite, and Tailwind CSS**.
 
 ## Professional positioning
 
 **Software Engineer | Full-Stack, Data-Intensive & Platform Systems**
 
-The portfolio presents full-stack application development, Python backend services, relational databases, data-intensive workflows, data platforms, system integration, testing, and containerized delivery. It distinguishes implemented project experience from longer-term technical direction.
+The portfolio presents full-stack application development, Python backend services, relational databases, data-intensive workflows, data platforms, mobile application development, system integration, testing, and containerized delivery. It distinguishes implemented project experience from longer-term technical direction.
+
+## Featured engineering work
+
+- **Customer360** — full-stack customer management application with FastAPI, React, TypeScript, PostgreSQL, authentication, authorization, migrations, tests, and Docker.
+- **Doc Service** — authenticated document processing application with asynchronous Gemini API integration.
+- **News Broadcast Updates** — three-member Final Year Project: community mobile news application with administrator moderation and AI-assisted video-to-text summarization.
+- **TeamFlow** — multi-tenant API with organization-scoped authorization and cross-tenant security tests.
+- **LinkVault** — URL shortening API with Redis caching, rate limiting, and PostgreSQL persistence.
+
+Additional data-intensive work includes EnviroTrack, SaaS Funnel & Revenue Analytics, Healthcare Analytics Platform, and Stock Market Analytics Pipeline.
 
 ## Project structure
 
@@ -21,15 +31,7 @@ src/
 │   ├── philosophy.ts  Engineering principles
 │   └── timeline.ts    Career direction and engineering areas
 ├── App.tsx            Page composition
-├── main.tsx           Application entry point
 └── index.css          Design tokens and base styles
-scripts/
-└── generate-cv.mjs    Builds the two-page PDF CV using Node.js built-ins
-public/
-├── favicon.svg
-├── og-cover.svg
-├── robots.txt
-└── sitemap.xml
 ```
 
 ## Run locally
@@ -41,8 +43,6 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite.
-
 ## Build and checks
 
 ```bash
@@ -52,7 +52,7 @@ npm run lint
 npm run format:check
 ```
 
-The production build generates `public/Mugheer_Islam_Khattak_Master_CV.pdf` before Vite copies the public assets into `dist/`. The generated PDF is intentionally not committed as a binary; the source CV content and generator are version-controlled in `scripts/generate-cv.mjs`.
+The production build generates `public/Mugheer_Islam_Khattak_Master_CV.pdf` before Vite copies public assets into `dist/`.
 
 ## Updating portfolio content
 
@@ -64,17 +64,10 @@ The production build generates `public/Mugheer_Islam_Khattak_Master_CV.pdf` befo
 | `src/content/timeline.ts` | Career direction and areas under development |
 | `scripts/generate-cv.mjs` | CV content and PDF layout |
 
-Update the CV generator whenever a material CV change is made, then run `npm run build` to regenerate the PDF.
-
 ## Deployment
-
-The site is a static Vite application and can be deployed to Vercel or another static host.
 
 - Build command: `npm run build`
 - Output directory: `dist`
+- Canonical URL: https://mugheer-site.vercel.app/
 
-The canonical site URL and sitemap currently use `https://mugheer-site.vercel.app/`. Update both if the production domain changes.
-
-## Scope
-
-This repository is the personal portfolio website, not a backend product. It intentionally does not add a database, authentication, CMS, contact API, Kubernetes, or microservices. Project descriptions are intended to reflect work implemented in the linked repositories; technologies being explored are described as development direction rather than completed production experience.
+Project descriptions are intended to reflect work implemented in the linked repositories; technologies being explored are described as development direction rather than completed production experience.
