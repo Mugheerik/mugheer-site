@@ -1,6 +1,6 @@
 export const profile = {
   name: "Mugheer Islam Khattak",
-  role: "Software Engineer | Data Platforms • Backend Systems • AI Integration",
+  role: "Software Engineer | Full-Stack, Data-Intensive & Platform Systems",
   location: "Abbottabad, Pakistan",
   email: "mugheer.ik1@gmail.com",
   github: "https://github.com/Mugheerik",
@@ -11,9 +11,9 @@ export const profile = {
 
 export const hero = {
   supportingText:
-    "I build data-intensive software systems: Python backend services, database-backed applications, reliable data pipelines, and AI-enabled workflows.",
+    "I build software applications and data-intensive systems, working across frontend interfaces, Python backend services, relational databases, and dependable data workflows.",
   secondaryText:
-    "My project work spans API design, PostgreSQL data modeling, authentication and authorization, multi-tenant access control, Redis caching, asynchronous processing, automated testing, Docker, and application delivery.",
+    "My project work includes full-stack applications, API design, PostgreSQL data modeling, authentication and authorization, multi-tenant access control, data ingestion, Redis caching, asynchronous processing, automated testing, Docker, and application delivery.",
   primaryCta: { label: "Explore Projects", href: "#work" },
   secondaryCtas: [
     { label: "Download CV", href: profile.resumePath },
@@ -24,9 +24,9 @@ export const hero = {
 
 export const about = {
   paragraphs: [
-    "I graduated with a BS in Software Engineering from COMSATS University Islamabad, Abbottabad Campus, in 2025. My work brings together backend software engineering, data platforms, databases, and practical AI integration, with an emphasis on building systems that are understandable, testable, and dependable.",
-    "On the data-platform side, EnviroTrack is an end-to-end environmental data application built around API ingestion, raw-data preservation, validation, incremental PostgreSQL upserts, pipeline-run tracking, freshness checks, and a deployed dashboard. My analytics projects extend this work into dbt models, dimensional modeling, and business reporting.",
-    "My backend projects include Customer360, TeamFlow, LinkVault, and Doc Service. They cover REST APIs, relational persistence, JWT authentication, role-based and tenant-aware authorization, Redis caching, asynchronous document processing, and Gemini API integration. My university final-year project, News Broadcast Updates, also included an AI-assisted video-to-text summarization integration.",
+    "I graduated with a BS in Software Engineering from COMSATS University Islamabad, Abbottabad Campus, in 2025. I build across the software stack, combining frontend application development, backend services, relational databases, and data-intensive workflows. My focus is on systems that are understandable, testable, maintainable, and dependable.",
+    "My full-stack and backend projects include Customer360, a customer management application built with FastAPI, React, TypeScript, and PostgreSQL; TeamFlow, a multi-tenant task management API with server-side authorization; LinkVault, a URL service using PostgreSQL and Redis; and Doc Service, an application for authenticated document uploads and asynchronous AI-assisted processing.",
+    "On the data-intensive systems side, EnviroTrack is an end-to-end environmental data application built around API ingestion, raw-data preservation, validation, incremental PostgreSQL upserts, pipeline-run tracking, freshness checks, and a deployed dashboard. My healthcare, stock, and SaaS projects extend this work into dbt transformations, dimensional modeling, and analytical reporting.",
   ],
 };
 
