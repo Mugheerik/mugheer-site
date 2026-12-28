@@ -14,7 +14,7 @@ export const featuredProjects: Project[] = [
   {
     id: "envirotrack",
     name: "EnviroTrack",
-    tagline: "Reliable Environmental Data Platform",
+    tagline: "Data-Intensive Environmental Platform",
     description:
       "An end-to-end environmental data application that ingests forecast data from Open-Meteo, preserves raw responses, validates and normalizes hourly records, and loads structured data into PostgreSQL. A deployed dashboard presents pipeline outputs, freshness, and data-quality information.",
     tech: ["Python", "SQL", "PostgreSQL", "Open-Meteo API", "Pandas", "Streamlit", "Plotly", "Docker", "pytest"],
@@ -30,6 +30,39 @@ export const featuredProjects: Project[] = [
     github: "https://github.com/Mugheerik/EnviroTrack",
     demo: "https://envirotrack-abbottabad.streamlit.app/",
   },
+  {
+    id: "customer360",
+    name: "Customer360",
+    tagline: "Full-Stack Customer Management Platform",
+    description:
+      "A full-stack customer management application built as a modular monolith, with a FastAPI backend, React/TypeScript frontend, and PostgreSQL persistence for customer records, notes, tasks, and activity history.",
+    tech: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "SQLAlchemy", "Alembic", "Docker"],
+    features: [
+      "Layered backend components and explicit REST API contracts",
+      "React and TypeScript application interface",
+      "JWT authentication and role-based authorization",
+      "Relational persistence, migrations, and transaction handling",
+      "Automated tests, Docker Compose, and GitHub Actions CI",
+    ],
+    github: "https://github.com/Mugheerik/customer360-platform",
+  },
+  {
+    id: "teamflow",
+    name: "TeamFlow",
+    tagline: "Multi-Tenant Backend Platform",
+    description:
+      "A backend API for organizations, memberships, projects, and tasks, focused on organization-scoped resources and secure server-side authorization.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "pytest", "Docker"],
+    features: [
+      "Owner, Admin, and Member authorization roles",
+      "Tenant-aware data access, database constraints, and indexes",
+      "Cross-tenant security tests and GitHub Actions CI",
+    ],
+    github: "https://github.com/Mugheerik/TeamFlow",
+  },
+];
+
+export const secondaryProjects: Project[] = [
   {
     id: "doc-service",
     name: "Doc Service",
@@ -48,41 +81,9 @@ export const featuredProjects: Project[] = [
     note: "Runs locally; no public demo is available.",
   },
   {
-    id: "customer360",
-    name: "Customer360",
-    tagline: "Customer Management Platform",
-    description:
-      "A full-stack customer management application built as a modular monolith, with a FastAPI backend, React/TypeScript frontend, and PostgreSQL persistence for customer records, notes, tasks, and activity history.",
-    tech: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL", "SQLAlchemy", "Alembic", "Docker"],
-    features: [
-      "Layered backend components and explicit REST API contracts",
-      "JWT authentication and role-based authorization",
-      "Relational persistence, migrations, and transaction handling",
-      "Automated tests, Docker Compose, and GitHub Actions CI",
-    ],
-    github: "https://github.com/Mugheerik/customer360-platform",
-  },
-];
-
-export const secondaryProjects: Project[] = [
-  {
-    id: "teamflow",
-    name: "TeamFlow",
-    tagline: "Multi-Tenant Task Management API",
-    description:
-      "A backend API for organizations, memberships, projects, and tasks, focused on organization-scoped resources and secure server-side authorization.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "pytest", "Docker"],
-    features: [
-      "Owner, Admin, and Member authorization roles",
-      "Tenant-aware data access, database constraints, and indexes",
-      "Cross-tenant security tests and GitHub Actions CI",
-    ],
-    github: "https://github.com/Mugheerik/TeamFlow",
-  },
-  {
     id: "linkvault",
     name: "LinkVault",
-    tagline: "URL Shortening & Analytics API",
+    tagline: "Backend Service & Caching",
     description:
       "An authenticated URL-shortening service with PostgreSQL persistence, Redis caching, rate limiting, link expiration, public redirects, and click analytics.",
     tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "GitHub Actions"],
