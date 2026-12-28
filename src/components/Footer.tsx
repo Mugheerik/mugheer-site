@@ -8,10 +8,9 @@ export default function Footer() {
           <div>
             <p className="font-display text-lg font-semibold">{profile.name}</p>
             <p className="mt-2 max-w-sm text-sm leading-relaxed text-graphite-muted">
-              Current focus: Python backend engineering, data platforms, and
-              AI-enabled application integration. Long-term direction:
-              distributed systems, platform reliability, and intelligent
-              software systems architecture.
+              Software Engineer focused on full-stack applications, data-intensive
+              systems, and reliable backend platforms. Long-term interests include
+              distributed systems and software architecture for intelligent platforms.
             </p>
           </div>
           <ul className="flex gap-6 font-mono text-xs uppercase tracking-[0.12em] text-graphite-muted">
